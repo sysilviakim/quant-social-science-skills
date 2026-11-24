@@ -6,7 +6,7 @@ Claude Code configuration for quantitative social science research by Seo-young 
 |-----------|--------------|
 | [`hooks/`](hooks/) | A PreToolUse guard that blocks permanent deletion, plus its Recycle-Bin helper |
 | [`rules/`](rules/) | Always-in-context instruction modules: R conventions, workflow policy |
-| [`skills/`](skills/) | On-demand Agent Skills for research QA and writing tasks |
+| [`skills/`](skills/) | On-demand Agent Skills for research QA, data collection, and writing tasks |
 | [`agents/`](agents/) | Subagent definitions for review and verification work |
 | [`settings/`](settings/) | A starter `~/.claude/settings.json` with the hook already wired |
 
