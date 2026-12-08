@@ -2,6 +2,8 @@
 
 **Full citation:** Rambachan, A., & Roth, J. (2023). A more credible approach to parallel trends. Review of Economic Studies, 90(5), 2555–2591. https://doi.org/10.1093/restud/rdad018
 
+**Contributor:** Hyeonbin Kim
+
 ---
 
 ## 1. What the paper establishes

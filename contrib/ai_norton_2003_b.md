@@ -1,6 +1,10 @@
+# Interaction Terms in Logit and Probit Models
+
 **Full citation:** Ai, Chunrong, and Edward C. Norton. 2003. “Interaction terms in logit and probit models.” Economics Letters 80(1): 123–129. https://doi.org/10.1016/S0165-1765(03)00032-6
 
 **Contributor:** Jeongeun Park
+
+---
 
 ## 1. What the paper establishes
 
@@ -12,23 +16,18 @@ Consequently, even when the interaction term coefficient is positive, interactio
 
 The authors therefore recommend directly calculating the difference in probability effects that is of interest. Specifically, researchers should calculate how the effect of one explanatory variable on probability changes with the value of another explanatory variable and report the standard error or confidence interval for that difference itself. They should also clearly state the explanatory variable values or ranges of change used in the calculation. This allows researchers to assess the magnitude, direction, and statistical uncertainty of the claimed interaction on the probability scale.
 
-
 ## 2. Checks for a reviewer
 
-**(a) Check whether effects are interpreted in terms of probabilities, log odds, or another specified quantity.**
-  Determine whether the paper’s claim concerns interaction on the probability scale or, for example, interaction in log odds in a logit model. Does the paper support a probability-scale claim solely with the sign or statistical significance of the interaction term coefficient?
-  
-**(b) Check whether interaction on the probability scale is calculated appropriately.** 
-  Check whether differences in probability effects are calculated using derivatives or discrete differences appropriate to the variable types and the changes being compared. Does the paper instead rely on the interaction term coefficient or on a marginal effect calculated by treating the interaction term as if it could vary independently of its component variables?
-  
-**(c) Check the explanatory variable values used to evaluate the effect.** 
-  Determine whether the interaction effect is calculated with the other explanatory variables held at specified values, or whether interaction effects are calculated using each observation’s explanatory variable values and then averaged. Does the paper apply results obtained under particular conditions to all cases and settings?
-  
-**(d) Check the uncertainty of the interaction effect itself.**
-  Check whether the paper reports a standard error or confidence interval for the difference between effects on the probability scale. Does it claim that this difference is statistically significant solely on the basis of the significance of the interaction term coefficient or of each effect considered separately?
-  
+**(a) Check whether effects are interpreted in terms of probabilities, log odds, or another specified quantity.** Determine whether the paper’s claim concerns interaction on the probability scale or, for example, interaction in log odds in a logit model. Does the paper support a probability-scale claim solely with the sign or statistical significance of the interaction term coefficient?
+
+**(b) Check whether interaction on the probability scale is calculated appropriately.** Check whether differences in probability effects are calculated using derivatives or discrete differences appropriate to the variable types and the changes being compared. Does the paper instead rely on the interaction term coefficient or on a marginal effect calculated by treating the interaction term as if it could vary independently of its component variables?
+
+**(c) Check the explanatory variable values used to evaluate the effect.** Determine whether the interaction effect is calculated with the other explanatory variables held at specified values, or whether interaction effects are calculated using each observation’s explanatory variable values and then averaged. Does the paper apply results obtained under particular conditions to all cases and settings?
+
+**(d) Check the uncertainty of the interaction effect itself.** Check whether the paper reports a standard error or confidence interval for the difference between effects on the probability scale. Does it claim that this difference is statistically significant solely on the basis of the significance of the interaction term coefficient or of each effect considered separately?
+
 ## 3. Evidence
-  
+
 **For (a).** "The interaction effect, which is often the variable of interest in applied econometrics, cannot be evaluated simply by looking at the sign, magnitude, or statistical significance of the coefficient on the interaction term when the model is nonlinear" (p. 129). The authors contrast linear models, where the interaction term coefficient equals the interaction effect, with a probit model, where interaction on the probability scale involves additional terms. This distinction shows why researchers must distinguish claims about probabilities from claims about other quantities, such as log odds in a logit model, when interpreting the coefficient (p. 124, equations 1–2).
 
 **For (b).** "The key point of this paper is that the interaction effect is found by computing cross derivatives (or differences), not by just looking at the coefficient on the interaction term" (p. 125). The paper derives the probability-scale interaction as a cross derivative and shows that it differs from the marginal effect obtained by treating the interaction term as a separate variable (p. 124, equation 2). The estimation section provides a general framework using derivatives for continuous variables and differences for discrete variables, with estimated coefficients substituted into the relevant expression (p. 125, equation 4).
@@ -36,7 +35,7 @@ The authors therefore recommend directly calculating the difference in probabili
 **For (c).** "Like the marginal effect of a single variable, the magnitude of the interaction effect depends on all the covariates in the model" (p. 129). The authors explain that interaction effects depend on the covariate values and can have different signs across observations (p. 124). Figures 1 and 2 illustrate this variation, while the conclusion cautions that simple summary measures can be difficult to interpret (pp. 126–129). These findings support explicitly reporting the values at which effects are evaluated and any procedure used to average them.
 
 **For (d).** "Use the t statistic to test the hypothesis that the interaction effect equals zero, for given x" (p. 125). The authors present a method for calculating the standard error of an estimated interaction effect, which measures the uncertainty of the estimate. The delta method used for this calculation accounts for uncertainty in the relevant estimated regression coefficients. Researchers can then use this standard error to test whether the interaction effect at specified covariate values is statistically distinguishable from zero (p. 125, equation 5). In the second empirical model, the interaction term coefficient is not statistically significant, but the probability-scale interaction is significant for most observations. This demonstrates that the two significance tests are not interchangeable (pp. 127–128).
-  
+
 ## 4. Scope
 
 **Applies to:** Studies using logit or probit models to assess whether the effect of one explanatory variable on the probability of an outcome depends on another explanatory variable. This includes cases where researchers conclude that no probability-scale interaction exists solely because the interaction term coefficient is not statistically significant.
@@ -58,7 +57,6 @@ The authors therefore recommend directly calculating the difference in probabili
 **SHOULD trigger:** Berry, William D., Jacqueline H. R. DeMeritt, and Justin Esarey. 2010. “Testing for Interaction in Binary Logit and Probit Models: Is a Product Term Essential?” American Journal of Political Science 54(1): 248–266.
 
 The empirical example in this paper uses a probit model to examine whether the effect of the voter registration deadline on the probability of voting varies by education level. Specifically, the authors calculate differences in predicted voting probabilities at each education level under a hypothetical shift in the registration deadline from 24.8 days before the election to election day. The remaining explanatory variables are held at their means or modes (p. 264, Figure 4). The authors then assess how these probability effects vary across education levels by calculating differences between effects and confidence intervals for those differences (p. 265). The example therefore falls within the scope of checks (a)–(d) and provides the calculations and reporting required by these checks.
-
 
 **Should NOT trigger:** DeMora, Stephanie L., Jennifer L. Merolla, Brian Newman, and Elizabeth J. Zechmeister. 2024. “Jesus was a Refugee: Religious Values Framing can Increase Support for Refugees Among White Evangelical Republicans.” Political Behavior 46: 2145–2168.
 

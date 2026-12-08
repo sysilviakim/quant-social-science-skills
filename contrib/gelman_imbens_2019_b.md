@@ -1,8 +1,10 @@
 # High-Order Polynomials in Regression Discontinuity Designs
 
+**Full citation:** Gelman, Andrew, and Guido Imbens. 2019. "Why High-Order Polynomials Should Not Be Used in Regression Discontinuity Designs." *Journal of Business & Economic Statistics* 37 (3): 447–56. <https://doi.org/10.1080/07350015.2017.1366909>.
+
 **Contributor:** Joonseok Kim
 
-**Full citation:** Gelman, Andrew, and Guido Imbens. 2019. "Why High-Order Polynomials Should Not Be Used in Regression Discontinuity Designs." *Journal of Business & Economic Statistics* 37 (3): 447–56. <https://doi.org/10.1080/07350015.2017.1366909>.
+---
 
 ## 1. What the paper establishes
 

@@ -1,8 +1,10 @@
 # Robust Nonparametric Confidence Intervals for Regression-Discontinuity Designs
 
+**Full citation:** Calonico, Sebastian, Matias D. Cattaneo, and Rocío Titiunik. 2014. "Robust Nonparametric Confidence Intervals for Regression-Discontinuity Designs." *Econometrica* 82(6): 2295–2326. doi:10.3982/ECTA11757.
+
 **Contributor:** Jina Kim
 
-**Full citation:** Calonico, Sebastian, Matias D. Cattaneo, and Rocío Titiunik. 2014. "Robust Nonparametric Confidence Intervals for Regression-Discontinuity Designs." *Econometrica* 82(6): 2295–2326. doi:10.3982/ECTA11757.
+---
 
 ## 1. What the paper establishes
 

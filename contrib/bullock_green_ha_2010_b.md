@@ -1,8 +1,3 @@
----
-output:
-  pdf_document: default
-  html_document: default
----
 # Mediation Analysis: Confounded Mediators, Compliers, and Heterogeneous Effects
 
 **Full citation:** Bullock, John G., Donald P. Green, and Shang E. Ha. 2010. "Yes, But What's the Mechanism? (Don't Expect an Easy Answer)." *Journal of Personality and Social Psychology* 98(4): 550–558. doi:10.1037/a0018933.

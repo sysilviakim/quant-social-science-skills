@@ -4,6 +4,8 @@
 
 **Contributor:** Hoik Jung
 
+---
+
 ## 1. What the paper establishes
 
 The paper breaks external validity into four questions. They concern populations (X), treatments (T), outcomes (Y), and contexts (C). Each has its own explicit causal assumption. The paper also separates two goals. Generalizing the magnitude of an effect requires strong assumptions. It uses weighting, outcome-model, or doubly robust estimators of a target-population effect, the T-PATE. Generalizing the sign requires only a weaker "range" assumption. It uses a partial conjunction test over deliberately varied outcomes, treatments, samples, or sites.

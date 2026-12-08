@@ -1,8 +1,8 @@
 # Matching Methods for Causal Inference with Time-Series Cross-Sectional Data
 
-**Contributor:** Gyujin Han
-
 **Full citation:** Imai, Kosuke, In Song Kim, and Erik H. Wang. 2023. "Matching Methods for Causal Inference with Time-Series Cross-Sectional Data." *American Journal of Political Science* 67 (3): 587–605.
+
+**Contributor:** Gyujin Han
 
 ---
 

@@ -1,10 +1,10 @@
 # Interaction Terms in Logit and Probit Models
 
+**Full citation:** Ai, Chunrong, and Edward C. Norton. 2003. "Interaction Terms in Logit and Probit Models." *Economics Letters* 80(1): 123–129. [doi:10.1016/S0165-1765(03)00032-6](doi:10.1016/S0165-1765(03)00032-6).
+
 **Contributor:** Hanul Kim
 
-**Full citation:** Ai, Chunrong, and Edward C. Norton. 2003. "Interaction Terms in Logit and Probit Models." *Economics Letters* 80(1): 123–129. [doi:10.1016/S0165-1765(03)00032-6](doi:10.1016/S0165-1765(03)00032-6){.uri}.
-
-------------------------------------------------------------------------
+---
 
 ## 1. What the paper establishes
 

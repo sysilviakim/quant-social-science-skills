@@ -1,8 +1,8 @@
 # Causal Inference in Conjoint Analysis
 
-**Contributor:** Haleen Jung
-
 **Full citation:** Hainmueller, Jens, Daniel J. Hopkins, and Teppei Yamamoto. 2014. "Causal Inference in Conjoint Analysis: Understanding Multidimensional Choices via Stated Preference Experiments." *Political Analysis* 22(1): 1–30. doi:10.1093/pan/mpt024.
+
+**Contributor:** Haleen Jung
 
 ---
 

@@ -1,16 +1,16 @@
 # Two-Way Fixed Effects Regression and Causal Inference with Panel Data
 
-**Contributor:** Nahyeon Lee
-
 **Full citation:** Imai, Kosuke, and In Song Kim. 2021. “On the Use of Two-Way Fixed Effects Regression Models for Causal Inference with Panel Data.” Political Analysis 29: 405–415. doi:10.1017/pan.2020.33.
+
+**Contributor:** Nahyeon Lee
 
 ---
 
 ## 1. What the paper establishes
 
-Two-way fixed effects (2FE) regression is widely used with panel data. Researchers often include unit and time fixed effects and then interpret the treatment coefficient causally. The usual intuition is that unit fixed effects remove unit-specific confounders, while time fixed effects remove time-specific confounders. 
+Two-way fixed effects (2FE) regression is widely used with panel data. Researchers often include unit and time fixed effects and then interpret the treatment coefficient causally. The usual intuition is that unit fixed effects remove unit-specific confounders, while time fixed effects remove time-specific confounders.
 
-Imai and Kim show that this interpretation is more model-dependent than it appears. The 2FE estimator can adjust for both types of unobserved confounding at the same time only by relying on an additive and separable functional form. It therefore should not be treated as a design-based, nonparametric solution to unobserved confounding. 
+Imai and Kim show that this interpretation is more model-dependent than it appears. The 2FE estimator can adjust for both types of unobserved confounding at the same time only by relying on an additive and separable functional form. It therefore should not be treated as a design-based, nonparametric solution to unobserved confounding.
 
 The paper also challenges a second common justification, that 2FE is simply a difference-in-differences (DiD) estimator.
 

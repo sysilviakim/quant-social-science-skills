@@ -1,8 +1,10 @@
 # The Design of Field Experiments With Survey Outcomes
 
+**Full citation:** Broockman, David E., Joshua L. Kalla, and Jasjeet S. Sekhon. 2017. "The Design of Field Experiments With Survey Outcomes: A Framework for Selecting More Efficient, Robust, and Ethical Designs." Political Analysis 25 (4): 435–64. doi:10.1017/pan.2017.27.
+
 **Contributor:** Yejin Park
 
-**Full citation:** Broockman, David E., Joshua L. Kalla, and Jasjeet S. Sekhon. 2017. "The Design of Field Experiments With Survey Outcomes: A Framework for Selecting More Efficient, Robust, and Ethical Designs." Political Analysis 25 (4): 435–64. doi:10.1017/pan.2017.27.
+---
 
 ## 1. What the paper establishes
 

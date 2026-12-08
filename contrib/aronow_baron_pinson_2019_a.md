@@ -1,8 +1,10 @@
 # Dropping Experimental Subjects Who Fail a Manipulation Check
 
+**Full citation:** Aronow, Peter M., Jonathon Baron, and Lauren Pinson. 2019. “A Note on Dropping Experimental Subjects who Fail a Manipulation Check.” _Political Analysis_ 27(4): 572–589. https://doi.org/10.1017/pan.2019.5.
+
 **Contributor:** Sang-un Youn
 
-**Full citation:** Aronow, Peter M., Jonathon Baron, and Lauren Pinson. 2019. “A Note on Dropping Experimental Subjects who Fail a Manipulation Check.” _Political Analysis_ 27(4): 572–589. https://doi.org/10.1017/pan.2019.5.
+---
 
 ## 1. What the paper establishes
 
