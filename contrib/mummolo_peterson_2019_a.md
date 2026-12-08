@@ -2,6 +2,8 @@
 
 **Full citation:** Mummolo, Jonathan, and Erik Peterson. 2019. "Demand Effects in Survey Experiments: An Empirical Assessment." *American Political Science Review* 113(2): 517–529. doi:10.1017/S0003055418000837.
 
+**Contributor:** Gyujin Han
+
 ---
 
 ## 1. What the paper establishes
