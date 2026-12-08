@@ -1,8 +1,10 @@
 # Potential Pitfalls in Difference-in-Differences Designs
 
+**Full citation:** Hassell, Hans J. G., and John B. Holbein. 2025. "Navigating Potential Pitfalls in Difference-in-Differences Designs: Reconciling Conflicting Findings on Mass Shootings' Effect on Electoral Outcomes." *American Political Science Review* 119(1): 240–260. doi:10.1017/S0003055424000108.
+
 **Contributor:** Haleen Jung
 
-**Full citation:** Hassell, Hans J. G., and John B. Holbein. 2025. "Navigating Potential Pitfalls in Difference-in-Differences Designs: Reconciling Conflicting Findings on Mass Shootings' Effect on Electoral Outcomes." *American Political Science Review* 119(1): 240–260. doi:10.1017/S0003055424000108.
+---
 
 ## 1. What the paper establishes
 
@@ -12,7 +14,7 @@ Studies using DiD designs have reached conflicting conclusions about whether mas
 
 ## 2. Checks for a reviewer
 
-**(a) Check whether a paper acknowledges potential issues with using DiD design.** If two assumptions -- parallel trends assumption and treatment effect homogeneity -- are violated, the result is likely misleading. 
+**(a) Check whether a paper acknowledges potential issues with using DiD design.** If two assumptions -- parallel trends assumption and treatment effect homogeneity -- are violated, the result is likely misleading.
 
 **(b) Check the paper's evidence on pretreatment parallel trends.** Locate a comparison of treated and control outcomes before exposure, a placebo estimate using outcomes dated before treatment, or an event study with several pre-exposure periods. Ask whether the displayed periods, treatment definition, and comparison group match the headline analysis. Do not treat a nonsignificant lead as proof of parallel counterfactual trends.
 
@@ -46,7 +48,7 @@ Studies using DiD designs have reached conflicting conclusions about whether mas
 
 ## 5. What failure looks like
 
-A paper presents a DiD estimate as its main causal result but treats its TWFE specification as sufficient without assessing threats to the identifying assumptions. When multiple pretreatment periods are available, its figures omit them or the text treats nonsignificant leads as proof of parallel trends. If the displayed pretreatment slopes differ, the paper offers neither a justified adjustment nor a sensitivity analysis, and its conclusion does not discuss how those checks affect the estimate. In different-time groups where effects may vary, it gives no account of the comparisons underlying its simple TWFE estimate or results from a suitable time-group-aware estimator. 
+A paper presents a DiD estimate as its main causal result but treats its TWFE specification as sufficient without assessing threats to the identifying assumptions. When multiple pretreatment periods are available, its figures omit them or the text treats nonsignificant leads as proof of parallel trends. If the displayed pretreatment slopes differ, the paper offers neither a justified adjustment nor a sensitivity analysis, and its conclusion does not discuss how those checks affect the estimate. In different-time groups where effects may vary, it gives no account of the comparisons underlying its simple TWFE estimate or results from a suitable time-group-aware estimator.
 
 ## 6. Test cases
 
